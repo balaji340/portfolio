@@ -1,0 +1,10 @@
+services:
+  - type: web_service
+    name: balaji-portfolio
+    env: node
+    plan: free
+    region: oregon
+    branch: main
+    buildCommand: npm install
+    startCommand: npm start
+    autoDeploy: true

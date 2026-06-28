@@ -1,0 +1,13 @@
+{
+  "name": "balaji-portfolio",
+  "version": "1.0.0",
+  "description": "Personal portfolio with a local SQLite-backed guestbook/comments section.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.0"
+  }
+}

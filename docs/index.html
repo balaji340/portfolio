@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Balaji — AI &amp; Web Developer</title>
+<meta name="description" content="Portfolio of Balaji — AI & Web Developer. Projects, skills, and a live guestbook." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ============ NAV ============ -->
+<header class="nav">
+  <a href="#top" class="nav__logo">balaji<span class="nav__cursor">_</span>/&gt;</a>
+  <nav class="nav__links">
+    <a href="#about">about</a>
+    <a href="#skills">skills</a>
+    <a href="#projects">projects</a>
+    <a href="#contact">contact</a>
+  </nav>
+  <div class="nav__icons">
+    <!-- EDIT ME: put your real GitHub username link here -->
+    <a class="nav__gh" href="https://github.com/balaji340" target="_blank" rel="noopener" aria-label="GitHub">
+      <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+        <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38
+        0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13
+        -.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07
+        -1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82
+        .64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12
+        .51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.74.54 1.5
+        0 1.08-.01 1.95-.01 2.22 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8Z"/>
+      </svg>
+    </a>
+    <!-- EDIT ME: put your real LinkedIn profile link here -->
+    <a class="nav__gh" href="#" target="_blank" rel="noopener" aria-label="LinkedIn">
+      <svg width="20" height="20" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true">
+        <path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708C16 15.487 15.474 16 14.825 16H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 0 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/>
+      </svg>
+    </a>
+  </div>
+</header>
+
+<!-- ============ HERO ============ -->
+<section id="top" class="hero-wrap">
+  <div id="magicRingsBg" class="hero__bg" aria-hidden="true"></div>
+  <div class="hero">
+  <div class="hero__terminal">
+    <div class="terminal__bar">
+      <span class="dot dot--r"></span><span class="dot dot--y"></span><span class="dot dot--g"></span>
+      <span class="terminal__title">balaji-bot — conversation</span>
+    </div>
+    <div class="terminal__body">
+      <p class="bubble bubble--visitor">hey — who am I talking to?</p>
+      <p class="bubble bubble--bot" id="typedReply"><span class="caret">▍</span></p>
+    </div>
+  </div>
+
+  <!-- EDIT ME: your name, title and one-line tagline -->
+  <h1 class="hero__name">Balaji</h1>
+  <p class="hero__title">AI &amp; Web Developer</p>
+  <p class="hero__tagline">I build responsive websites and AI assistants that can actually hold a conversation.</p>
+
+  <div class="hero__cta">
+    <a href="#projects" class="btn btn--primary">View Projects</a>
+    <a href="#contact" class="btn btn--ghost">Leave a Message</a>
+  </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section id="about" class="section">
+  <p class="eyebrow">About</p>
+  <h2 class="section__heading">A bit about me</h2>
+  <!-- EDIT ME: replace this paragraph with your real story -->
+  <p class="section__lede">
+    I'm Balaji, a developer focused on building products that feel responsive and intuitive —
+    from clean, fast websites to small AI assistants that can hold a real conversation. I started
+    with the fundamentals — HTML, CSS, and JavaScript — then moved into exploring how machines
+    process language, which led to the chatbot featured in my projects below. I learn by building:
+    each project here started as a focused, hands-on exercise and grew into something I actively
+    use and showcase today.
+  </p>
+</section>
+
+<!-- ============ SKILLS ============ -->
+<section id="skills" class="section">
+  <p class="eyebrow">Skills</p>
+  <h2 class="section__heading">What I work with</h2>
+
+  <div class="skills">
+    <div class="skills__group">
+      <p class="skills__cmd">Languages</p>
+      <div class="tags">
+        <span class="tag">Python</span>
+        <span class="tag">JavaScript</span>
+        <span class="tag">HTML</span>
+        <span class="tag">CSS</span>
+        <span class="tag">SQL</span>
+      </div>
+    </div>
+
+    <div class="skills__group">
+      <p class="skills__cmd">Frameworks &amp; Libraries</p>
+      <div class="tags">
+        <span class="tag">Node.js</span>
+        <span class="tag">Express</span>
+        <span class="tag">React</span>
+      </div>
+    </div>
+
+    <div class="skills__group">
+      <p class="skills__cmd">Tools &amp; Platforms</p>
+      <div class="tags">
+        <span class="tag">Git &amp; GitHub</span>
+        <span class="tag">SQLite</span>
+        <span class="tag">VS Code</span>
+        <span class="tag">Linux / Bash</span>
+      </div>
+    </div>
+  </div>
+  <!-- EDIT ME: add/remove tags above to match your real skills -->
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section id="projects" class="section">
+  <p class="eyebrow">Projects</p>
+  <h2 class="section__heading">Things I've built</h2>
+
+  <div class="projects">
+
+    <article class="project-card">
+      <h3 class="project-card__title">Chatbot Assistant</h3>
+      <p class="project-card__desc">
+        A beginner-friendly AI chatbot for simple conversations — it's the same persona
+        greeting you at the top of this page. Built with Python and a lightweight HTML front end.
+      </p>
+      <div class="tags tags--sm">
+        <span class="tag">Python</span>
+        <span class="tag">HTML</span>
+      </div>
+      <div class="project-card__links">
+        <a href="https://github.com/balaji340/chatbot" target="_blank" rel="noopener" class="btn btn--sm btn--ghost">GitHub</a>
+        <!-- EDIT ME: replace # with your deployed/live link once you host the chatbot -->
+        <a href="#" class="btn btn--sm btn--primary">Live Demo</a>
+      </div>
+    </article>
+
+    <article class="project-card">
+      <h3 class="project-card__title">This Portfolio</h3>
+      <p class="project-card__desc">
+        The site you're on right now — a Node.js + Express backend with a local SQLite
+        database for the guestbook, and a vanilla JS front end dressed up like a chat window.
+      </p>
+      <div class="tags tags--sm">
+        <span class="tag">Node.js</span>
+        <span class="tag">Express</span>
+        <span class="tag">SQLite</span>
+      </div>
+      <div class="project-card__links">
+        <!-- EDIT ME: push this code to your own GitHub repo, then put the link here -->
+        <a href="#" class="btn btn--sm btn--ghost">GitHub</a>
+        <!-- EDIT ME: replace # with your deployed link once you host this portfolio -->
+        <a href="#" class="btn btn--sm btn--primary">Live Demo</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section id="contact" class="section">
+  <p class="eyebrow">Contact</p>
+  <h2 class="section__heading">Let's build something together</h2>
+  <p class="section__lede section__lede--tight">
+    This static version is ready for GitHub Pages. Send me a message using one of the links below.
+  </p>
+
+  <div class="contact-direct">
+    <a href="https://wa.me/8610095836" target="_blank" rel="noopener" class="btn btn--primary contact-direct__btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.8-.9-.3-.1-.5-.1-.6.1-.2.3-.7.9-.9 1-.2.2-.3.2-.6.1-.9-.4-1.8-1-2.6-1.8-.7-.7-1.3-1.5-1.7-2.4-.1-.2 0-.4.1-.5.2-.2.5-.5.6-.7.1-.2.1-.4 0-.6-.1-.2-.6-1.4-.8-1.9-.2-.5-.4-.4-.6-.4h-.5c-.2 0-.5.1-.7.3-.7.6-1.1 1.5-1.1 2.5.1 1.2.6 2.3 1.4 3.3 1.5 2 3.4 3.4 5.7 4.2 1 .4 2.1.5 3.1.2.7-.2 1.3-.7 1.6-1.4.1-.3.1-.7.1-1 0-.2-.1-.1-.6-.3Z"/><path d="M12 2C6.5 2 2 6.5 2 12c0 1.8.5 3.6 1.4 5.1L2 22l5-1.3c1.5.8 3.2 1.3 4.9 1.3 5.5 0 10-4.5 10-10S17.5 2 12 2Zm0 18.3c-1.6 0-3.1-.4-4.5-1.2l-.3-.2-3 .8.8-2.9-.2-.3C4 15.1 3.6 13.6 3.6 12 3.6 7.4 7.4 3.6 12 3.6S20.4 7.4 20.4 12 16.6 20.3 12 20.3Z"/></svg>
+      Chat on WhatsApp
+    </a>
+    <a href="#" target="_blank" rel="noopener" class="btn btn--ghost contact-direct__btn">
+      <svg width="18" height="18" viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708C16 15.487 15.474 16 14.825 16H1.175C.526 16 0 15.487 0 14.854V1.146zm4.943 12.248V6.169H2.542v7.225h2.401zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248-.822 0-1.359.54-1.359 1.248 0 .694.521 1.248 1.327 1.248h.016zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016a5.54 5.54 0 0 0 .016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225h2.4z"/></svg>
+      LinkedIn
+    </a>
+    <a href="mailto:balajibalaji262715@gmail.com" class="btn btn--ghost contact-direct__btn">
+      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+      Email me
+    </a>
+  </div>
+</section>
+
+<footer class="footer">
+  <p>Built by Balaji · <a href="https://github.com/balaji340" target="_blank" rel="noopener">github.com/balaji340</a></p>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="magic-rings.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

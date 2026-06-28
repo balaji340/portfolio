@@ -1,0 +1,14 @@
+{
+  "project": {
+    "name": "balaji-portfolio"
+  },
+  "services": [
+    {
+      "name": "web",
+      "type": "web_service",
+      "env": "node",
+      "buildCommand": "npm install",
+      "startCommand": "npm start"
+    }
+  ]
+}
